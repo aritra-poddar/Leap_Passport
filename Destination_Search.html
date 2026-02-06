@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Destination Search | Leap Passport</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .scrollbar-hide::-webkit-scrollbar {
+            display: none;
+        }
+        .scrollbar-hide {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-white dark:bg-background-dark min-h-screen text-[#111418] dark:text-white transition-colors duration-300">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-[#f0f2f4] dark:border-gray-800 px-6 md:px-20 py-4 bg-white dark:bg-gray-900 sticky top-0 z-50">
+<div class="flex items-center gap-3">
+<a class="flex items-center gap-3 group" href="#">
+<div class="size-10 bg-primary rounded-xl flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-2xl">flight_takeoff</span>
+</div>
+<h2 class="text-[#111418] dark:text-white text-xl font-bold leading-tight tracking-tight">Leap Passport</h2>
+</a>
+</div>
+<div class="flex flex-1 justify-end gap-4 md:gap-8 items-center">
+<button class="flex min-w-[120px] cursor-pointer items-center justify-center gap-2 rounded-full h-11 px-5 bg-primary/10 text-primary hover:bg-primary/20 transition-all font-bold text-sm">
+<span class="material-symbols-outlined text-xl">loyalty</span>
+<span class="truncate">1,250 Miles</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 border-2 border-primary/20" data-alt="User profile avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBnnCUMhrQJ72H_HfkUMhUdTfzmQ1Ene_2k674dQv-EmJ0nedxTKr_a4mf6dbtd0hz96VfUqtanO9zgR_wad5NR6FrD1wmh8XiWPs4FN0sOdX7Gk3nbf_9Hx8IOR78lfk7juOGlYUfd5TyM7cGxzlceOzct-mJlW-3PJSzZ43jFqxHODONWEV6MjoaDTzYH4PNYIGgByO7_O9JjwSeX4KFXzMbluA5DREQzD2Tjfb8Bk-XE6_ntIhT3Tkj6eBFn2XTP7fbYAVUK0rBb");'></div>
+</div>
+</header>
+<main class="flex flex-1 flex-col items-center">
+<section class="w-full bg-[#f8faff] dark:bg-gray-900/50 py-16 px-6 md:px-20 border-b border-gray-100 dark:border-gray-800">
+<div class="max-w-[1000px] mx-auto text-center">
+<h1 class="text-[#111418] dark:text-white text-4xl md:text-5xl font-extrabold leading-tight tracking-tight mb-8">Find Your University</h1>
+<div class="relative max-w-2xl mx-auto">
+<span class="material-symbols-outlined absolute left-5 top-1/2 -translate-y-1/2 text-gray-400 text-2xl">search</span>
+<input class="w-full h-16 pl-14 pr-6 rounded-2xl border-none bg-white dark:bg-gray-800 shadow-xl shadow-primary/5 focus:ring-2 focus:ring-primary text-lg transition-all dark:text-white" placeholder="Search by university name, country, or course..." type="text"/>
+<div class="absolute right-3 top-1/2 -translate-y-1/2">
+<button class="bg-primary text-white h-11 px-6 rounded-xl font-bold hover:bg-blue-600 transition-colors">Search</button>
+</div>
+</div>
+<div class="flex flex-wrap justify-center gap-2 mt-6">
+<span class="text-sm text-gray-500 dark:text-gray-400 mr-2">Popular:</span>
+<button class="px-4 py-1.5 rounded-full bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 text-sm font-medium hover:border-primary hover:text-primary transition-all">Canada</button>
+<button class="px-4 py-1.5 rounded-full bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 text-sm font-medium hover:border-primary hover:text-primary transition-all">STEM</button>
+<button class="px-4 py-1.5 rounded-full bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 text-sm font-medium hover:border-primary hover:text-primary transition-all">QS Top 100</button>
+</div>
+</div>
+</section>
+<section class="w-full max-w-[1000px] py-12 px-6">
+<div class="flex items-center justify-between mb-8">
+<h2 class="text-2xl font-bold text-[#111418] dark:text-white">Trending Destinations</h2>
+<div class="flex items-center gap-2">
+<span class="text-sm font-medium text-gray-500">Sort by:</span>
+<select class="bg-transparent border-none text-sm font-bold text-primary focus:ring-0 cursor-pointer">
+<option>Rankings</option>
+<option>Popularity</option>
+</select>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="group bg-white dark:bg-gray-900 rounded-2xl overflow-hidden border border-gray-100 dark:border-gray-800 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+<div class="relative h-48 overflow-hidden">
+<img alt="University of Toronto" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDO_0-Spi2w5iEP6NlxvMGUX_1OMobh0fd-cAvl-6GZZMiB5WZJdIoZ5b5F4rveKPdOldh30bXflqnyydRXyNjwvve0SgjHFMw3XT9TGbfpdUVfNv5nXd670x5M3rM9U5KKrxL0OaHUHbOfGlZ0IzbzRgyVoAUen26O_MCZVUcc9xiZJtbDOeejhWcLEtQYZpflRJLQKqiFe4KjwsdQPW2eE4Ft4jvWX0mBZOwFcxDHD3KI3xH67PetHOo6EUDEHMECmaattsf6OpwP"/>
+<div class="absolute top-4 left-4">
+<span class="bg-white/90 dark:bg-gray-900/90 backdrop-blur-sm px-3 py-1 rounded-lg text-xs font-bold text-primary shadow-sm uppercase tracking-wider">QS #21</span>
+</div>
+<button class="absolute top-4 right-4 size-8 rounded-full bg-white/90 dark:bg-gray-900/90 backdrop-blur-sm flex items-center justify-center text-gray-400 hover:text-red-500 transition-colors">
+<span class="material-symbols-outlined text-xl">favorite</span>
+</button>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<h3 class="text-xl font-bold mb-1 text-[#111418] dark:text-white">University of Toronto</h3>
+<div class="flex items-center gap-1 text-gray-500 dark:text-gray-400 text-sm mb-4">
+<span class="material-symbols-outlined text-sm">location_on</span>
+<span>Toronto, Canada</span>
+</div>
+<div class="flex gap-4 mb-6">
+<div class="flex flex-col">
+<span class="text-[10px] uppercase font-bold text-gray-400 tracking-wider">Acceptance</span>
+<span class="font-bold text-sm">43%</span>
+</div>
+<div class="w-px h-8 bg-gray-100 dark:bg-gray-800"></div>
+<div class="flex flex-col">
+<span class="text-[10px] uppercase font-bold text-gray-400 tracking-wider">Tuition</span>
+<span class="font-bold text-sm">$45k-$60k</span>
+</div>
+</div>
+<button class="w-full mt-auto bg-primary text-white py-3 rounded-xl font-bold flex items-center justify-center gap-2 hover:bg-blue-600 transition-colors">
+<span class="material-symbols-outlined text-xl">bookmark_add</span>
+                                Save to Passport
+                            </button>
+</div>
+</div>
+<div class="group bg-white dark:bg-gray-900 rounded-2xl overflow-hidden border border-gray-100 dark:border-gray-800 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+<div class="relative h-48 overflow-hidden">
+<img alt="McGill University" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCn0HIScYoHLA1ZnkE6I22Q_x2CbB-clfOELE0TQc8Njd9DGokqnaBuljzYELQGDVboPIYCmkZ9Z5Hz6M6gLAu7UT2hoCPQApFDA5vWX6VpO91wz05Yh12-gbI8quva4r4ipPcxc-WRCr0xMdXijQEDTT7l2lDpEi6krQ1A4adh29zppfE-J10UGzzaiFRsToBu6aI0ca3I0ATcb3qS032YdO0FJ8Ohd6fcQ2a88GErpzJVQUikzqDAi4BnO6yPspU1wOPbU8KWU8Cj"/>
+<div class="absolute top-4 left-4">
+<span class="bg-white/90 dark:bg-gray-900/90 backdrop-blur-sm px-3 py-1 rounded-lg text-xs font-bold text-primary shadow-sm uppercase tracking-wider">QS #30</span>
+</div>
+<button class="absolute top-4 right-4 size-8 rounded-full bg-white/90 dark:bg-gray-900/90 backdrop-blur-sm flex items-center justify-center text-gray-400 hover:text-red-500 transition-colors">
+<span class="material-symbols-outlined text-xl">favorite</span>
+</button>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<h3 class="text-xl font-bold mb-1 text-[#111418] dark:text-white">McGill University</h3>
+<div class="flex items-center gap-1 text-gray-500 dark:text-gray-400 text-sm mb-4">
+<span class="material-symbols-outlined text-sm">location_on</span>
+<span>Montreal, Canada</span>
+</div>
+<div class="flex gap-4 mb-6">
+<div class="flex flex-col">
+<span class="text-[10px] uppercase font-bold text-gray-400 tracking-wider">Acceptance</span>
+<span class="font-bold text-sm">46%</span>
+</div>
+<div class="w-px h-8 bg-gray-100 dark:bg-gray-800"></div>
+<div class="flex flex-col">
+<span class="text-[10px] uppercase font-bold text-gray-400 tracking-wider">Tuition</span>
+<span class="font-bold text-sm">$30k-$50k</span>
+</div>
+</div>
+<button class="w-full mt-auto bg-primary text-white py-3 rounded-xl font-bold flex items-center justify-center gap-2 hover:bg-blue-600 transition-colors">
+<span class="material-symbols-outlined text-xl">bookmark_add</span>
+                                Save to Passport
+                            </button>
+</div>
+</div>
+<div class="group bg-white dark:bg-gray-900 rounded-2xl overflow-hidden border border-gray-100 dark:border-gray-800 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col">
+<div class="relative h-48 overflow-hidden">
+<img alt="University of British Columbia" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCH62yNWvc9vBJEzceqgiDD0AqnxZO_ZKkEZGaaFtVsuG8pHsGgUOIkJSa8g29uQSf23LSmsLCnKlxBjSVykOHI3pxbwPlSPSw1gHH4jnAnOukXH3ek_UXAZ9m1bGgq4yNYd0Ij6ttorrk-0_ANeUsW-qqhaoVIgxvJnIxLmeZXQPObDhIZUauBnOnxjn2PSpl98ToicGKD1df8W2qgXiJk8U19X2q_Hp3UETiriaQNyE361MudrzzcsDyRDi2H_BbUWEy4d_ZONeHk"/>
+<div class="absolute top-4 left-4">
+<span class="bg-white/90 dark:bg-gray-900/90 backdrop-blur-sm px-3 py-1 rounded-lg text-xs font-bold text-primary shadow-sm uppercase tracking-wider">QS #34</span>
+</div>
+<button class="absolute top-4 right-4 size-8 rounded-full bg-white/90 dark:bg-gray-900/90 backdrop-blur-sm flex items-center justify-center text-gray-400 hover:text-red-500 transition-colors">
+<span class="material-symbols-outlined text-xl">favorite</span>
+</button>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<h3 class="text-xl font-bold mb-1 text-[#111418] dark:text-white">University of British Columbia</h3>
+<div class="flex items-center gap-1 text-gray-500 dark:text-gray-400 text-sm mb-4">
+<span class="material-symbols-outlined text-sm">location_on</span>
+<span>Vancouver, Canada</span>
+</div>
+<div class="flex gap-4 mb-6">
+<div class="flex flex-col">
+<span class="text-[10px] uppercase font-bold text-gray-400 tracking-wider">Acceptance</span>
+<span class="font-bold text-sm">52%</span>
+</div>
+<div class="w-px h-8 bg-gray-100 dark:bg-gray-800"></div>
+<div class="flex flex-col">
+<span class="text-[10px] uppercase font-bold text-gray-400 tracking-wider">Tuition</span>
+<span class="font-bold text-sm">$38k-$55k</span>
+</div>
+</div>
+<button class="w-full mt-auto bg-primary text-white py-3 rounded-xl font-bold flex items-center justify-center gap-2 hover:bg-blue-600 transition-colors">
+<span class="material-symbols-outlined text-xl">bookmark_add</span>
+                                Save to Passport
+                            </button>
+</div>
+</div>
+</div>
+<div class="mt-16 flex flex-col items-center gap-4">
+<button class="px-8 py-3 rounded-full border-2 border-primary text-primary font-bold hover:bg-primary hover:text-white transition-all">
+                        Show More Universities
+                    </button>
+<p class="text-sm text-gray-400 font-medium tracking-wide">Showing 3 of 150+ Top Universities</p>
+</div>
+</section>
+</main>
+<footer class="fixed bottom-8 left-1/2 -translate-x-1/2 bg-white/80 dark:bg-gray-900/80 backdrop-blur-xl border border-gray-200 dark:border-gray-800 px-8 py-4 rounded-3xl shadow-2xl z-50">
+<nav class="flex items-center gap-10">
+<a class="flex flex-col items-center gap-1 group" href="#">
+<span class="material-symbols-outlined text-gray-400 group-hover:text-primary transition-colors">dashboard</span>
+<span class="text-[10px] font-bold text-gray-400 group-hover:text-primary uppercase tracking-tighter">Terminal</span>
+</a>
+<a class="flex flex-col items-center gap-1 group text-primary" href="#">
+<span class="material-symbols-outlined">explore</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Destinations</span>
+</a>
+<a class="flex flex-col items-center gap-1 group" href="#">
+<span class="material-symbols-outlined text-gray-400 group-hover:text-primary transition-colors">assignment</span>
+<span class="text-[10px] font-bold text-gray-400 group-hover:text-primary uppercase tracking-tighter">My Plan</span>
+</a>
+<a class="flex flex-col items-center gap-1 group" href="#">
+<span class="material-symbols-outlined text-gray-400 group-hover:text-primary transition-colors">currency_exchange</span>
+<span class="text-[10px] font-bold text-gray-400 group-hover:text-primary uppercase tracking-tighter">Miles</span>
+</a>
+</nav>
+</footer>
+</div>
+
+</body></html>

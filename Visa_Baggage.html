@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Visa Baggage Checklist | Leap Passport</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .suitcase-handle {
+            position: relative;
+        }
+        .suitcase-handle::before {
+            content: '';
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 12px;
+            background: #e5e7eb;
+            border-radius: 6px 6px 0 0;
+        }
+        .dark .suitcase-handle::before {
+            background: #374151;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen text-[#111418] dark:text-white transition-colors duration-300">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-[#f0f2f4] dark:border-gray-800 px-6 md:px-20 py-4 bg-white dark:bg-gray-900">
+<div class="flex items-center gap-3">
+<a class="flex items-center gap-3" href="#">
+<div class="size-10 bg-primary rounded-xl flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-2xl">flight_takeoff</span>
+</div>
+<h2 class="text-[#111418] dark:text-white text-xl font-bold leading-tight tracking-tight">Leap Passport</h2>
+</a>
+</div>
+<div class="flex flex-1 justify-end gap-4 md:gap-8 items-center">
+<button class="flex min-w-[120px] cursor-pointer items-center justify-center gap-2 rounded-full h-11 px-5 bg-primary/10 text-primary hover:bg-primary/20 transition-all font-bold text-sm">
+<span class="material-symbols-outlined text-xl">loyalty</span>
+<span class="truncate">1,250 Miles</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 border-2 border-primary/20" data-alt="User profile avatar of Rahul" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBnnCUMhrQJ72H_HfkUMhUdTfzmQ1Ene_2k674dQv-EmJ0nedxTKr_a4mf6dbtd0hz96VfUqtanO9zgR_wad5NR6FrD1wmh8XiWPs4FN0sOdX7Gk3nbf_9Hx8IOR78lfk7juOGlYUfd5TyM7cGxzlceOzct-mJlW-3PJSzZ43jFqxHODONWEV6MjoaDTzYH4PNYIGgByO7_O9JjwSeX4KFXzMbluA5DREQzD2Tjfb8Bk-XE6_ntIhT3Tkj6eBFn2XTP7fbYAVUK0rBb");'></div>
+</div>
+</header>
+<main class="flex flex-1 justify-center py-8 px-6 md:px-20">
+<div class="layout-content-container flex flex-col max-w-[800px] flex-1">
+<div class="flex flex-col gap-2 mb-10">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-base">arrow_back</span>
+<span class="text-sm font-bold uppercase tracking-wider">Back to Terminal</span>
+</div>
+<h1 class="text-[#111418] dark:text-white text-4xl font-extrabold leading-tight tracking-tight">Your Baggage Check-list</h1>
+<p class="text-[#617289] dark:text-gray-400 text-lg font-medium">Pack your digital suitcase with the required documents for your visa application.</p>
+</div>
+<div class="flex flex-col gap-6">
+<div class="suitcase-handle group relative bg-white dark:bg-gray-900 rounded-2xl p-6 border-2 border-gray-100 dark:border-gray-800 shadow-sm hover:shadow-md transition-all">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="size-14 rounded-xl bg-green-50 dark:bg-green-900/20 flex items-center justify-center text-green-600 dark:text-green-400">
+<span class="material-symbols-outlined text-3xl">badge</span>
+</div>
+<div>
+<h3 class="text-lg font-bold text-[#111418] dark:text-white">Passport Copy</h3>
+<p class="text-sm text-green-600 dark:text-green-400 font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-base">check_circle</span>
+                                        Verified &amp; Packed
+                                    </p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<button class="p-2 text-[#617289] hover:text-primary transition-colors">
+<span class="material-symbols-outlined">visibility</span>
+</button>
+<div class="h-8 w-px bg-gray-100 dark:bg-gray-800"></div>
+<span class="material-symbols-outlined text-green-500 text-3xl">check_circle</span>
+</div>
+</div>
+</div>
+<div class="suitcase-handle group relative bg-white dark:bg-gray-900 rounded-2xl p-6 border-2 border-primary/20 dark:border-primary/30 shadow-sm hover:shadow-md transition-all">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="size-14 rounded-xl bg-amber-50 dark:bg-amber-900/20 flex items-center justify-center text-amber-600 dark:text-amber-400">
+<span class="material-symbols-outlined text-3xl">translate</span>
+</div>
+<div>
+<h3 class="text-lg font-bold text-[#111418] dark:text-white">IELTS Score Card</h3>
+<p class="text-sm text-amber-600 dark:text-amber-400 font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-base animate-pulse">hourglass_empty</span>
+                                        Verification Pending
+                                    </p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="px-3 py-1 bg-amber-100 dark:bg-amber-900/40 text-amber-700 dark:text-amber-300 rounded-full text-xs font-bold uppercase tracking-tighter">
+                                    In Review
+                                </div>
+<span class="material-symbols-outlined text-amber-500 text-3xl">pending</span>
+</div>
+</div>
+</div>
+<div class="suitcase-handle group relative bg-white dark:bg-gray-900 rounded-2xl p-6 border-2 border-dashed border-gray-300 dark:border-gray-700 shadow-sm hover:shadow-md transition-all">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div class="flex items-center gap-4">
+<div class="size-14 rounded-xl bg-gray-50 dark:bg-gray-800 flex items-center justify-center text-gray-400">
+<span class="material-symbols-outlined text-3xl">description</span>
+</div>
+<div>
+<h3 class="text-lg font-bold text-[#111418] dark:text-white">Statement of Purpose (SOP)</h3>
+<p class="text-sm text-[#617289] dark:text-gray-400">Missing from your baggage</p>
+</div>
+</div>
+<button class="flex items-center justify-center gap-2 bg-primary text-white px-6 py-3 rounded-xl font-bold text-sm hover:scale-[1.02] active:scale-95 transition-all shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-xl">upload</span>
+                                Upload Document
+                            </button>
+</div>
+</div>
+<div class="suitcase-handle group relative bg-white dark:bg-gray-900 rounded-2xl p-6 border-2 border-dashed border-gray-300 dark:border-gray-700 shadow-sm opacity-60">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div class="flex items-center gap-4">
+<div class="size-14 rounded-xl bg-gray-50 dark:bg-gray-800 flex items-center justify-center text-gray-400">
+<span class="material-symbols-outlined text-3xl">recommend</span>
+</div>
+<div>
+<h3 class="text-lg font-bold text-[#111418] dark:text-white">Letter of Recommendation</h3>
+<p class="text-sm text-[#617289] dark:text-gray-400">Unlock after completing SOP</p>
+</div>
+</div>
+<div class="flex items-center text-gray-400">
+<span class="material-symbols-outlined">lock</span>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-12 p-8 bg-primary/5 dark:bg-primary/10 rounded-3xl border border-primary/10 flex flex-col md:flex-row items-center justify-between gap-6">
+<div class="flex items-center gap-4">
+<div class="size-16 rounded-full bg-white dark:bg-gray-800 border-4 border-primary flex items-center justify-center">
+<span class="text-primary font-black text-xl">50%</span>
+</div>
+<div>
+<h4 class="font-bold text-[#111418] dark:text-white">Halfway There!</h4>
+<p class="text-sm text-[#617289] dark:text-gray-400">Complete 2 more tasks to earn 200 Miles.</p>
+</div>
+</div>
+<div class="flex -space-x-3">
+<div class="size-10 rounded-full bg-green-500 border-2 border-white dark:border-gray-900 flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-xl">check</span>
+</div>
+<div class="size-10 rounded-full bg-green-500 border-2 border-white dark:border-gray-900 flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-xl">check</span>
+</div>
+<div class="size-10 rounded-full bg-gray-200 dark:bg-gray-700 border-2 border-white dark:border-gray-900"></div>
+<div class="size-10 rounded-full bg-gray-200 dark:bg-gray-700 border-2 border-white dark:border-gray-900"></div>
+</div>
+</div>
+<div class="mt-12 flex items-start gap-4 p-6 bg-amber-50 dark:bg-amber-900/10 border border-amber-200 dark:border-amber-900/30 rounded-2xl">
+<span class="material-symbols-outlined text-amber-600 mt-1">lightbulb</span>
+<div>
+<h5 class="font-bold text-amber-800 dark:text-amber-400 text-sm">Travel Tip: Document Safety</h5>
+<p class="text-amber-700 dark:text-amber-500 text-xs leading-relaxed mt-1">Always keep physical notarized copies of these documents in your carry-on baggage. Digital copies here help us speed up your visa filing process.</p>
+</div>
+</div>
+</div>
+</main>
+</div>
+<a href="index.html" class="flex items-center gap-2 text-primary">
+</body></html>

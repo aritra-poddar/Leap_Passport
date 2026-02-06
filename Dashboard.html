@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>Leap Passport Dashboard</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+
+<style>
+body{
+  font-family:'Plus Jakarta Sans',sans-serif;
+  background:#f6f7f8;
+}
+</style>
+</head>
+
+
+<body class="min-h-screen">
+
+<!-- ================= HEADER ================= -->
+<header class="bg-white px-8 py-4 flex items-center justify-between shadow-sm">
+
+  <div class="flex items-center gap-3">
+    <div class="bg-blue-600 text-white p-2 rounded-xl">
+      <span class="material-symbols-outlined">flight_takeoff</span>
+    </div>
+    <h2 class="text-xl font-bold">Leap Passport</h2>
+  </div>
+
+  <div class="flex items-center gap-4">
+    <div class="bg-blue-100 text-blue-600 px-5 py-2 rounded-full font-bold flex items-center gap-2">
+      <span class="material-symbols-outlined text-sm">loyalty</span>
+      1,250 Miles
+    </div>
+
+    <img src="https://i.pravatar.cc/40" class="rounded-full"/>
+  </div>
+</header>
+
+
+
+<!-- ================= MAIN ================= -->
+<main class="max-w-7xl mx-auto px-8 py-10">
+
+<!-- greeting -->
+<h1 class="text-4xl font-extrabold mb-2">Hi, Rahul</h1>
+<p class="text-gray-500 mb-8">Welcome back to The Terminal. Your next adventure awaits.</p>
+
+
+
+<!-- ================= BOARDING PASS ================= -->
+<div class="bg-white rounded-3xl shadow-lg p-10 mb-14 flex flex-col lg:flex-row justify-between gap-10">
+
+  <div class="flex-1">
+    <p class="text-blue-600 font-bold text-xs tracking-widest uppercase mb-2">Boarding Pass</p>
+    <h2 class="text-3xl font-extrabold mb-6">University of Toronto</h2>
+
+    <div class="grid grid-cols-3 gap-6 mb-8">
+      <div>
+        <p class="text-gray-400 text-xs">DEPARTURE</p>
+        <p class="font-bold">Today, 20:00</p>
+      </div>
+      <div>
+        <p class="text-gray-400 text-xs">GATE</p>
+        <p class="font-bold">B2</p>
+      </div>
+      <div>
+        <p class="text-gray-400 text-xs">SEAT</p>
+        <p class="font-bold">1A</p>
+      </div>
+    </div>
+
+    <button class="bg-blue-600 text-white px-8 py-3 rounded-full font-bold shadow hover:scale-105 transition">
+      BOARD FLIGHT (15 MINS)
+    </button>
+  </div>
+
+  <div class="flex items-center justify-center">
+    <div class="bg-gray-100 p-10 rounded-2xl text-5xl">QR</div>
+  </div>
+</div>
+
+
+
+<!-- ================= TRAVEL HISTORY ================= -->
+<div class="flex justify-between items-center mb-6">
+  <h2 class="text-2xl font-bold">Your Travel History</h2>
+  <span class="text-blue-600 font-semibold cursor-pointer">View Logbook</span>
+</div>
+
+<div class="flex gap-10 mb-16 overflow-x-auto">
+
+  <div class="text-center">
+    <div class="w-20 h-20 rounded-full bg-green-100 flex items-center justify-center text-green-600 font-bold">✓</div>
+    <p class="font-bold mt-2">Monday</p>
+    <p class="text-xs text-gray-400">+50 Miles</p>
+  </div>
+
+  <div class="text-center">
+    <div class="w-20 h-20 rounded-full bg-green-100 flex items-center justify-center text-green-600 font-bold">✓</div>
+    <p class="font-bold mt-2">Tuesday</p>
+    <p class="text-xs text-gray-400">+50 Miles</p>
+  </div>
+
+  <div class="text-center opacity-50">
+    <div class="w-20 h-20 rounded-full bg-red-100 flex items-center justify-center text-red-600">✕</div>
+    <p class="font-bold mt-2">Wednesday</p>
+    <p class="text-xs">0 Miles</p>
+  </div>
+
+</div>
+
+
+
+<!-- ================= DASHBOARD ICONS ================= -->
+<div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6">
+
+  <!-- Destination -->
+  <a href="Destination_Search.html" class="bg-white rounded-3xl shadow p-6 flex gap-4 items-center hover:shadow-lg transition">
+    <span class="material-symbols-outlined text-blue-600 text-3xl">explore</span>
+    <div>
+      <p class="font-bold">Destination Search</p>
+      <p class="text-xs text-gray-500">Browse universities</p>
+    </div>
+  </a>
+
+  <!-- Visa -->
+  <a href="Visa_Baggage.html" class="bg-white rounded-3xl shadow p-6 flex gap-4 items-center hover:shadow-lg transition">
+    <span class="material-symbols-outlined text-purple-600 text-3xl">work</span>
+    <div>
+      <p class="font-bold">Visa Baggage</p>
+      <p class="text-xs text-gray-500">Check requirements</p>
+    </div>
+  </a>
+
+  <!-- Exchange -->
+  <a href="Exchange_Office.html" class="bg-white rounded-3xl shadow p-6 flex gap-4 items-center hover:shadow-lg transition">
+    <span class="material-symbols-outlined text-amber-600 text-3xl">currency_exchange</span>
+    <div>
+      <p class="font-bold">Exchange Office</p>
+      <p class="text-xs text-gray-500">Redeem miles</p>
+    </div>
+  </a>
+
+  <!-- Logbook -->
+  <a href="Travel_Logbook.html" class="bg-white rounded-3xl shadow p-6 flex gap-4 items-center hover:shadow-lg transition">
+    <span class="material-symbols-outlined text-rose-600 text-3xl">book</span>
+    <div>
+      <p class="font-bold">Travel Logbook</p>
+      <p class="text-xs text-gray-500">Journal path</p>
+    </div>
+  </a>
+
+  <!-- Immigration -->
+  <a href="Immigration_Closed.html" class="bg-white rounded-3xl shadow p-6 flex gap-4 items-center hover:shadow-lg transition">
+    <span class="material-symbols-outlined text-teal-600 text-3xl">assignment_turned_in</span>
+    <div>
+      <p class="font-bold">Immigration</p>
+      <p class="text-xs text-gray-500">Passport control</p>
+    </div>
+  </a>
+
+</div>
+
+</main>
+</body>
+</html>

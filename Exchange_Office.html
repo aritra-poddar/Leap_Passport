@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Exchange Office | Leap Passport</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .reward-card:hover .reward-icon {
+            transform: scale(1.1) rotate(-5deg);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen text-[#111418] dark:text-white transition-colors duration-300">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-[#f0f2f4] dark:border-gray-800 px-6 md:px-20 py-4 bg-white dark:bg-gray-900 sticky top-0 z-50">
+<div class="flex items-center gap-3">
+<a class="flex items-center gap-3" href="#">
+<div class="size-10 bg-primary rounded-xl flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-2xl">flight_takeoff</span>
+</div>
+<h2 class="text-[#111418] dark:text-white text-xl font-bold leading-tight tracking-tight">Leap Passport</h2>
+</a>
+</div>
+<div class="flex flex-1 justify-end gap-4 md:gap-8 items-center">
+<nav class="hidden md:flex items-center gap-6 mr-4">
+<a class="text-sm font-bold text-[#617289] hover:text-primary transition-colors" href="#">The Terminal</a>
+<a class="text-sm font-bold text-primary border-b-2 border-primary pb-1" href="#">Exchange Office</a>
+</nav>
+<button class="flex min-w-[120px] cursor-pointer items-center justify-center gap-2 rounded-full h-11 px-5 bg-primary/10 text-primary hover:bg-primary/20 transition-all font-bold text-sm">
+<span class="material-symbols-outlined text-xl">loyalty</span>
+<span class="truncate">1,250 Miles</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 border-2 border-primary/20" data-alt="User profile avatar of Rahul" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBnnCUMhrQJ72H_HfkUMhUdTfzmQ1Ene_2k674dQv-EmJ0nedxTKr_a4mf6dbtd0hz96VfUqtanO9zgR_wad5NR6FrD1wmh8XiWPs4FN0sOdX7Gk3nbf_9Hx8IOR78lfk7juOGlYUfd5TyM7cGxzlceOzct-mJlW-3PJSzZ43jFqxHODONWEV6MjoaDTzYH4PNYIGgByO7_O9JjwSeX4KFXzMbluA5DREQzD2Tjfb8Bk-XE6_ntIhT3Tkj6eBFn2XTP7fbYAVUK0rBb");'></div>
+</div>
+</header>
+<main class="flex flex-1 justify-center py-8 px-6 md:px-20">
+<div class="layout-content-container flex flex-col max-w-[1200px] flex-1">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2 text-primary mb-2">
+<span class="material-symbols-outlined text-xl">currency_exchange</span>
+<span class="text-xs font-bold uppercase tracking-widest">Duty Free Rewards</span>
+</div>
+<h1 class="text-[#111418] dark:text-white text-4xl font-extrabold leading-tight tracking-tight">The Exchange Office</h1>
+<p class="text-[#617289] dark:text-gray-400 text-lg font-medium">Turn your hard-earned Miles into valuable study abroad perks.</p>
+</div>
+<div class="flex gap-2">
+<div class="bg-white dark:bg-gray-900 px-4 py-2 rounded-xl border border-gray-100 dark:border-gray-800 shadow-sm flex items-center gap-3">
+<div class="p-2 bg-amber-100 dark:bg-amber-900/30 rounded-lg">
+<span class="material-symbols-outlined text-amber-600 text-xl">history</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[10px] text-[#617289] uppercase font-bold">Redemption History</span>
+<span class="text-sm font-bold">4 Rewards Claimed</span>
+</div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-20">
+<div class="reward-card group bg-white dark:bg-gray-900 rounded-xl overflow-hidden border border-gray-100 dark:border-gray-800 shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-xl transition-all flex flex-col">
+<div class="p-8 flex flex-col items-center text-center flex-1">
+<div class="reward-icon size-20 mb-6 bg-blue-50 dark:bg-blue-900/20 rounded-2xl flex items-center justify-center transition-transform duration-300">
+<span class="material-symbols-outlined text-4xl text-blue-600">record_voice_over</span>
+</div>
+<div class="mb-4">
+<span class="inline-flex items-center gap-1.5 py-1 px-3 rounded-full bg-primary/10 text-primary text-[11px] font-bold uppercase tracking-wider mb-3">
+<span class="material-symbols-outlined text-xs">loyalty</span> 500 Miles
+                            </span>
+<h3 class="text-xl font-bold text-[#111418] dark:text-white mb-2">Free Mock Interview</h3>
+<p class="text-sm text-[#617289] dark:text-gray-400 leading-relaxed">
+                                1-on-1 session with a senior mentor to perfect your university interview skills.
+                            </p>
+</div>
+</div>
+<div class="px-8 pb-8">
+<button class="w-full h-12 bg-[#111418] dark:bg-primary text-white rounded-full font-bold text-sm hover:scale-[1.02] active:scale-[0.98] transition-all">
+                            Redeem Reward
+                        </button>
+</div>
+</div>
+<div class="reward-card group bg-white dark:bg-gray-900 rounded-xl overflow-hidden border border-gray-100 dark:border-gray-800 shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-xl transition-all flex flex-col">
+<div class="p-8 flex flex-col items-center text-center flex-1">
+<div class="reward-icon size-20 mb-6 bg-purple-50 dark:bg-purple-900/20 rounded-2xl flex items-center justify-center transition-transform duration-300">
+<span class="material-symbols-outlined text-4xl text-purple-600">confirmation_number</span>
+</div>
+<div class="mb-4">
+<span class="inline-flex items-center gap-1.5 py-1 px-3 rounded-full bg-primary/10 text-primary text-[11px] font-bold uppercase tracking-wider mb-3">
+<span class="material-symbols-outlined text-xs">loyalty</span> 2,000 Miles
+                            </span>
+<h3 class="text-xl font-bold text-[#111418] dark:text-white mb-2">IELTS Voucher</h3>
+<p class="text-sm text-[#617289] dark:text-gray-400 leading-relaxed">
+                                Get a 50% discount on your next IELTS exam registration fee.
+                            </p>
+</div>
+</div>
+<div class="px-8 pb-8">
+<button class="w-full h-12 bg-gray-200 dark:bg-gray-800 text-gray-500 dark:text-gray-400 rounded-full font-bold text-sm cursor-not-allowed flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">lock</span>
+                            Need 750 more
+                        </button>
+</div>
+</div>
+<div class="reward-card group bg-white dark:bg-gray-900 rounded-xl overflow-hidden border border-gray-100 dark:border-gray-800 shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-xl transition-all flex flex-col">
+<div class="p-8 flex flex-col items-center text-center flex-1">
+<div class="reward-icon size-20 mb-6 bg-green-50 dark:bg-green-900/20 rounded-2xl flex items-center justify-center transition-transform duration-300">
+<span class="material-symbols-outlined text-4xl text-green-600">payments</span>
+</div>
+<div class="mb-4">
+<span class="inline-flex items-center gap-1.5 py-1 px-3 rounded-full bg-primary/10 text-primary text-[11px] font-bold uppercase tracking-wider mb-3">
+<span class="material-symbols-outlined text-xs">loyalty</span> 1,200 Miles
+                            </span>
+<h3 class="text-xl font-bold text-[#111418] dark:text-white mb-2">Application Fee Waiver</h3>
+<p class="text-sm text-[#617289] dark:text-gray-400 leading-relaxed">
+                                Waive the application fee for any one of our 500+ partner universities.
+                            </p>
+</div>
+</div>
+<div class="px-8 pb-8">
+<button class="w-full h-12 bg-primary text-white rounded-full font-bold text-sm hover:scale-[1.02] active:scale-[0.98] transition-all shadow-lg shadow-primary/30">
+                            Redeem Reward
+                        </button>
+</div>
+</div>
+<div class="reward-card group bg-white dark:bg-gray-900 rounded-xl overflow-hidden border border-gray-100 dark:border-gray-800 shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-xl transition-all flex flex-col">
+<div class="p-8 flex flex-col items-center text-center flex-1">
+<div class="reward-icon size-20 mb-6 bg-amber-50 dark:bg-amber-900/20 rounded-2xl flex items-center justify-center transition-transform duration-300">
+<span class="material-symbols-outlined text-4xl text-amber-600">edit_document</span>
+</div>
+<div class="mb-4">
+<span class="inline-flex items-center gap-1.5 py-1 px-3 rounded-full bg-primary/10 text-primary text-[11px] font-bold uppercase tracking-wider mb-3">
+<span class="material-symbols-outlined text-xs">loyalty</span> 800 Miles
+                            </span>
+<h3 class="text-xl font-bold text-[#111418] dark:text-white mb-2">Expert SOP Review</h3>
+<p class="text-sm text-[#617289] dark:text-gray-400 leading-relaxed">
+                                Professional feedback on your Statement of Purpose from international experts.
+                            </p>
+</div>
+</div>
+<div class="px-8 pb-8">
+<button class="w-full h-12 bg-[#111418] dark:bg-primary text-white rounded-full font-bold text-sm hover:scale-[1.02] active:scale-[0.98] transition-all">
+                            Redeem Reward
+                        </button>
+</div>
+</div>
+<div class="reward-card group bg-white dark:bg-gray-900 rounded-xl overflow-hidden border border-gray-100 dark:border-gray-800 shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-xl transition-all flex flex-col">
+<div class="p-8 flex flex-col items-center text-center flex-1">
+<div class="reward-icon size-20 mb-6 bg-red-50 dark:bg-red-900/20 rounded-2xl flex items-center justify-center transition-transform duration-300">
+<span class="material-symbols-outlined text-4xl text-red-600">verified_user</span>
+</div>
+<div class="mb-4">
+<span class="inline-flex items-center gap-1.5 py-1 px-3 rounded-full bg-primary/10 text-primary text-[11px] font-bold uppercase tracking-wider mb-3">
+<span class="material-symbols-outlined text-xs">loyalty</span> 1,500 Miles
+                            </span>
+<h3 class="text-xl font-bold text-[#111418] dark:text-white mb-2">Priority Visa Support</h3>
+<p class="text-sm text-[#617289] dark:text-gray-400 leading-relaxed">
+                                Express consultation for your student visa application process.
+                            </p>
+</div>
+</div>
+<div class="px-8 pb-8">
+<button class="w-full h-12 bg-gray-200 dark:bg-gray-800 text-gray-500 dark:text-gray-400 rounded-full font-bold text-sm cursor-not-allowed flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">lock</span>
+                            Need 250 more
+                        </button>
+</div>
+</div>
+<div class="bg-gray-50/50 dark:bg-gray-800/30 rounded-xl border border-dashed border-gray-200 dark:border-gray-700 flex flex-col items-center justify-center p-8 text-center min-h-[300px]">
+<div class="size-16 mb-4 rounded-full border-2 border-dashed border-gray-300 dark:border-gray-600 flex items-center justify-center">
+<span class="material-symbols-outlined text-gray-400">add_task</span>
+</div>
+<p class="font-bold text-gray-500 dark:text-gray-400">New Rewards Loading...</p>
+<p class="text-xs text-gray-400 mt-1">Keep earning miles to unlock more.</p>
+</div>
+</div>
+<div class="bg-primary/5 dark:bg-primary/10 rounded-2xl p-8 flex flex-col md:flex-row items-center justify-between gap-6 border border-primary/10">
+<div class="flex items-center gap-6">
+<div class="size-16 bg-white dark:bg-gray-900 rounded-full flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-primary text-3xl">help_outline</span>
+</div>
+<div>
+<h4 class="font-bold text-lg">How to earn more Miles?</h4>
+<p class="text-sm text-[#617289] dark:text-gray-400">Complete your daily study tasks, attend webinars, and hit university application milestones.</p>
+</div>
+</div>
+<button class="px-8 py-3 bg-white dark:bg-gray-900 text-primary border border-primary/20 rounded-full font-bold text-sm hover:bg-primary hover:text-white transition-all">
+                    View Earn Guide
+                </button>
+</div>
+</div>
+</main>
+<div class="md:hidden fixed bottom-0 left-0 right-0 bg-white dark:bg-gray-900 border-t border-gray-100 dark:border-gray-800 p-4 flex justify-around items-center z-50">
+<button class="flex flex-col items-center gap-1 text-[#617289]">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-[10px] font-bold uppercase">Terminal</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="text-[10px] font-bold uppercase">Exchange</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-[#617289]">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-bold uppercase">Profile</span>
+</button>
+</div>
+</div>
+
+</body></html>
